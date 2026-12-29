@@ -1,12 +1,10 @@
-👋 Hi, I’m @rayankhan49
-👀 I’m interested in CAD design, automation, and renewable energy
-🌱 I’m currently learning Python and advancing my skills in SolidWorks
-💞️ I’m looking to collaborate on mechanical design and simulation projects
-📫 How to reach me: krayan420@gmail.com
-😄 Pronouns: He/Him
-⚡ Fun fact: I can talk for hours about politics, business, and gaming!
+### Rayan Khan
 
-<!---
-rayankhan49/rayankhan49 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Mechanical engineer (B.Sc., CUET, 2026) working on composites, lithium-ion batteries and machine learning for materials. Applying for a funded MS or PhD for Fall 2027.
+
+- **Research:** machine learning for natural-fibre polymer composites with study-grouped validation; CFD thermal modelling of 18650 cells during fast charging; Al–Cu metal matrix composites
+- **Papers:** 4 conference papers presented at ICMIEE 2026 and IEOM 2026
+- **Tools:** Python (pandas, scikit-learn, SHAP), ANSYS Fluent, SOLIDWORKS (CSWP), MATLAB
+- **Portfolio:** [rayankhan49.github.io](https://rayankhan49.github.io)
+
+[LinkedIn](https://www.linkedin.com/in/rayan-khan-b79513247/) · [Google Scholar](https://scholar.google.com/citations?user=47mIacEAAAAJ) · [ORCID](https://orcid.org/0009-0001-8387-7777) · [ResearchGate](https://www.researchgate.net/profile/Rayan-Khan-7) · rayankhan.cuet@gmail.com
